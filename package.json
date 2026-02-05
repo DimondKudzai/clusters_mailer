@@ -1,0 +1,11 @@
+{
+  "name": "mail-sender",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "nodemailer": "^6.7.2",
+    "node-fetch": "^3.2.3"
+  }
+}
