@@ -7,6 +7,7 @@ export default async (req, res) => {
     try {
         const response = await fetch('https://clustershub.co.zw/usersapiyese');           
         const emails = await response.json();
+        const testAdress = "diamondkudzai70@gmail.com";
         const transporter = nodemailer.createTransport({
             host: process.env.MAIL_SERVER,
             port: process.env.MAIL_PORT,
@@ -20,7 +21,7 @@ export default async (req, res) => {
         for (const email of emails) {
             await transporter.sendMail({
                 from: process.env.MAIL_DEFAULT_SENDER,
-                to: email.email,
+                to: testAdress, //email.email,
                 subject,
                 html: body
             });

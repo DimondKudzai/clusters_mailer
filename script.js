@@ -14,8 +14,8 @@ form.addEventListener('submit', async (e) => {
      <section>
      <p>${bodyText}</p>    
      </section>                                                
-     
-     <a href="clustershub.co.zw/home">
+     <br>
+     <a href="https://clustershub.co.zw/home">
      <button class="dashboardBtn">Clusters Hub Dasboard</button>
      </a>
      </center>
